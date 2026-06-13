@@ -1,0 +1,33 @@
+{
+  "name": "media-tracker",
+  "version": "1.0.0",
+  "description": "Full-stack media tracker for movies, TV shows, and books with ratings, watchlist, and AI recommendations",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "db:init": "node scripts/init-db.js",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vidyans26/media-tracker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Vidyans26/media-tracker/issues"
+  },
+  "homepage": "https://github.com/Vidyans26/media-tracker#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "pg": "^8.21.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
